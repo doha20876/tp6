@@ -1,0 +1,26 @@
+package tp;
+
+
+public class Audio extends Media {
+private int duree;
+
+
+public Audio(String titre, int duree) {
+super(titre);
+this.duree = duree;
+}
+
+
+
+public void lire() {
+System.out.println("Lecture audio : " + titre);
+}
+
+
+
+public int getDuree() {
+return duree;
+}
+}
+
+
